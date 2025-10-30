@@ -1,0 +1,6 @@
+face_recognition
+dlib
+opencv-python
+pandas
+openpyxl
+tk
